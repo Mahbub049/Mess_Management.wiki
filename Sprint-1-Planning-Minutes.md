@@ -13,7 +13,7 @@
 **Actions**
 
 **=======**
-* 1 Create a Trello board ….
+* 1 Create a Trello board.
 * 2 Create a GitHub repository.
 * 3 Create a slack account.
 * 4 Document project details in GitHub wiki pages.
