@@ -1,6 +1,6 @@
 * [Home](https://github.com/Mahbub049/Mess_Management/wiki) 
 
-* [SRS](https://github.com/abdulmukit98/techshopJU/wiki/Software-Requirment-Specification)<br>
+* [SRS](https://github.com/Mahbub049/Mess_Management/wiki/SRS)<br>
 * Meetings
    * [Sprint-1 Planning Agenda](https://github.com/Mahbub049/Mess_Management/wiki/Sprint-1-Planning-Agenda)
    * [Sprint-1 Planning Minutes](https://github.com/Mahbub049/Mess_Management/wiki/Sprint-1-Planning-Minutes)
