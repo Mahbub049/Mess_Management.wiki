@@ -12,11 +12,12 @@
         github wiki’s
         Trello
         Slack
+        Xampp
 
 **Decisions Needed**
 
 **================**
-* Decisions taken on which functions a sprint will be considered from product backlog.
+* Decisions taken on which functions a sprint will be considered from the product backlog.
 
 
 
@@ -26,5 +27,6 @@
 
 * Every member needs to be added to the GitHub repository as **collaborators**. 
 * Features for Sprint-1 need to be discussed.
+* Features needs to be developed.
 
 **Prepared By: Muhammad Mahbub Sarwar Shafi**
