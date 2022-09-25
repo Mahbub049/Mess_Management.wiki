@@ -292,3 +292,5 @@ The following are the list of conventions an acronym used in this document and t
 *	**Client:** Intended users for the software.
 *	**SQL:** Structured Query Language; used to retrieve information from a database.
 *	**MySQL:** A SQL server; used to store data in an organized format.
+
+**Prepared By: Muhammad Mahbub Sarwar Shafi**
