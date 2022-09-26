@@ -18,16 +18,15 @@
 * Discussed about 9 features for sprint 1
 * Everyone should complete the frontend part of the application as below- 
 1. Login, admin_billing (admin side), Member Request (admin side)
-1. SignUp, UpdateMenu
+1. SignUp, UpdateMenu, userHome
 1. adminHome (admin side), User_Billing
 1. foodRequest (admin side)
-1. Menu
-1. Req_Meal (admin side)
 
 * Everyone should complete the backend part of the applicaiton as below-
 1. Login
-1. SignUp
+1. updateMenu
 1. adminHome (admin side)
+1. foodRequest
 
 * Give Task 1 (Discussed about git and github).
 
