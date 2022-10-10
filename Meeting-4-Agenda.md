@@ -1,0 +1,37 @@
+**Date/Location:** 9-October-2022 at 08:30 PM in ZOOM
+
+**Information Updates/Reminders**
+
+**=============================**
+*	Next 25-Sep-2022 -- 17-Oct-2022  is for Sprint-2
+
+*	Everyone should be able to use 
+        
+        Virtual Studio Code 
+        Github
+        github wiki’s
+        Trello
+        Slack
+*	Everyone should be able to code in 
+
+        HTML
+        CSS
+        PHP
+        Bootstrap
+        Laravel   
+
+**Decisions Needed**
+
+**================**
+* Decisions taken on which functions a sprint will be considered from product backlog.
+
+
+
+**General Items**
+
+**=============**
+
+* Every member needs to be added to the GitHub repository as **collaborators**. 
+* Features for Sprint-2 need to be discussed.
+
+**Prepared By: Fariha Zaman Nishat**
